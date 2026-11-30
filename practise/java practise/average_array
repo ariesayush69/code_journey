@@ -1,0 +1,29 @@
+import java.util.*;
+class average_array
+{
+    public static void main(String[] args) {
+        int sum=0;
+        double avg;
+        int c=0;
+        Scanner kb = new Scanner(System.in);
+        int arr1[][] = new int[3][3];
+        int arr2[][] = new int[3][3];
+
+       
+        System.out.println("Enter 9 elements for the 3x3 matrix:");
+        for (int i = 0; i < 3; i++) {
+            for (int j = 0; j < 3; j++) {
+                arr1[i][j] = kb.nextInt();
+            }
+        }
+        System.out.println("Average of array");
+        for (int i = 0; i < 3; i++) {
+            for (int j = 0; j < 3; j++) {
+                sum=sum+ arr1[i][j];
+                c++;
+            }
+        }
+        avg = sum/2;
+        System.out.println(avg);
+    }
+}
