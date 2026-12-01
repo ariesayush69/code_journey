@@ -19,3 +19,7 @@ re.findall(r"[^0-9]",text)
 
 text="Hello@World#2026".         #extract everything except the special character
 re.findall("[^@#!]",text)
+
+
+text="education"              #remove all the vowels
+re.findall("[^aeiou]",text)
