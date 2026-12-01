@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+    <script>
+        //you can write js logic here but this should be under body after all the logic of ui 
+        
+        // var(2014) , let(after 2014 ) , const(after 2014) - keyword before writing the variable 
+        
+        //var doesnt tell that the variable is already defined and overrides with the new value whereas "let" resolved this problem
+        
+
+        //const - it makes the variable value final you cannot chnage it further in the program 
+
+
+         // "use strict" - when we use this that makes this language strict (eg- age =18{now this will show error in console otherwise without this this it would have worked perfectly})
+
+         //age =18;
+        //console.log(age);
+
+        //---------operators------------
+        
+         
+        let x = 10 ;
+        let y = 20 ;
+        console.log(x+y);
+        console.log(x-y);
+        console.log(x%y);
+        console.log(x/y);
+        console.log(x*y);
+        let z = x*y;
+        console.log(z);
+        console.log(typeof z);
+        // tells the typeof variable
+
+        // assignment operators
+        console.log(x===y)
+        //all other are same here also 
+
+        //logical operator
+        //( && , || , ! )
+
+        //shortcut operations also works here
+        //eg -> x+=x
+          
+
+         
+        
+        
+        
+    </script>
+</body>
+</html>
