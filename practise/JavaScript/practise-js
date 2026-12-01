@@ -1,0 +1,66 @@
+<html lang="en">
+    <body>
+        <script>
+            // let name = prompt ("Enter you name")     this is to take input from user
+            // console.log(name)
+            // console.log(typeof name)
+        
+        //   let menu = 2;
+        //   switch(menu){
+        //     case 1:
+        //         console.log("pizza")
+        //         break;
+        //     case 2:
+        //         console.log("burger")
+        //         break;
+
+
+
+        // let button = parseInt(prompt("press a button"))
+        //  switch(button){
+        //     case "1":
+        //         console.log("Hindi")
+        //         break;
+        //     case "1":
+        //         console.log("English")
+        //         break;
+            
+        //     case "1":
+        //         console.log("maths")
+        //         break;
+        //     case "1":
+        //         console.log("Python")
+        //         break;
+        //     case "1":
+        //         console.log("Jav")  
+        //         break;
+        //     default:
+        //         console.log("invalid ")                  
+              
+
+    //    for(let i=1 ;i<=10;i++)    //for looping in js
+    //    {
+    //     console.log(i)
+    //    }
+
+    // let i =1;            // for while loop ..
+    // while(i<=10){
+    //     console.log(i)
+    //     i++;
+    // }
+    
+    function greet(name){
+        console.log("Good Morning "+name)
+    }
+    let fName=prompt("Enter you name")               //to enter value from user 
+    let LName=prompt("Enter you last name")
+    greet(fName)
+    greet(LName) 
+
+
+                
+          
+        
+        </script>
+    </body>
+</html>
