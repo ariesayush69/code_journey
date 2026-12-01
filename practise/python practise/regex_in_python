@@ -5,3 +5,9 @@ re.findall(r"[A-Z1-9]",text)
 
 text="hello my NAMe is AYUSh"  # extracting all the words with only lowercase letters
 re.findall(r"[a-z]+",text)
+
+
+import re       #extract all the english alphabets  
+text ="Hello PYThon Programing"
+z=re.findall(r"[A-Za-z]",text)
+print(z)
