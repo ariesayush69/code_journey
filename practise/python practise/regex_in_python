@@ -1,0 +1,2 @@
+text="AbC123xy45"                    #extracting only the alphabets and numbers
+re.findall(r"[A-Z1-9]",text)
