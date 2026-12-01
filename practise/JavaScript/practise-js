@@ -49,18 +49,97 @@
     //     i++;
     // }
     
-    function greet(name){
-        console.log("Good Morning "+name)
-    }
-    let fName=prompt("Enter you name")               //to enter value from user 
-    let LName=prompt("Enter you last name")
-    greet(fName)
-    greet(LName) 
+    // function greet(name){
+    //     console.log("Good Morning "+name)
+    // }
+    // let fName=prompt("Enter you name")               //to enter value from user 
+    // let LName=prompt("Enter you last name")
+    // greet(fName)
+    // greet(LName) 
+
+//    console.log("enter you number")          //to add two number
+// function add(a, b) {
+//     return a + b
+// }
+// let a = Number(prompt("enter number 1"))                     //check this type in case to input a nummber instead of a string 
+// let b = Number(prompt("enter number 2"))
+// let z = add(a, b)
+// console.log(z)
 
 
-                
-          
+    //P___R___A___C___T___I___C____E
+
+    
+    // function greet()
+    // {
+    //     console.log("hello world")
+    // }
+    // greet()
+             
+    
+    //  function name(name){
+    //     console.log("my name is "+name)
+    //  }     
+    //  name("ayush")
+
+
+
+    //  function numbers(n){
+    //     for (i=1;i<=n;i++)
+    //  {
+    //     console.log(i)
+    //  }
+    //  }
+    //  numbers(14)
+
+
+
+
+    // sum=0
+    // function sumnum(n){
+    //     for (i=1;i<=n;i++)
+    //  {
+    //     sum+=i
+    //  }
+    //  console.log(sum)
+    //  }
+    //  sumnum(14)
+
+     
+    //  multiple=1
+    //  function table(num){
+    //     for(let i=1;i<=10;i++){
+    //         multiple=num*i
+    //         console.log(num+" X "+i+" = "+multiple)
+    //         multiple=1
+    //     }
+    //  }
+    //  table(5)
         
+
+
+    //  function voting(age)
+    //  {
+    //     if(age>=18)
+    //     console.log("eligible")
+    //     else{
+    //     console.log("not eligibe")
+    //       }
+    //  }
+    //  voting(19)
+
+
+
+    //  fact=1
+    //  function factorial(n){
+    //     for(let i=1;i<=n;i++)
+    //  {
+    //     fact=fact*i;
+    //  }
+    //  return fact;
+    //  }
+    //  console.log(factorial(5))
+
         </script>
     </body>
 </html>
