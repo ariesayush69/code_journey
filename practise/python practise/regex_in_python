@@ -25,9 +25,6 @@ text="education"              #remove all the vowels
 re.findall("[^aeiou]",text)
 
 
-
-
-
 text="Order123Price500"              #remove digits from string USING SUB METHOD("WHAT TO CHANGE","WITH WHAT TO CHANGE",WHERE TO CHANGE)
 re.sub("[0-9]","",text)
 
