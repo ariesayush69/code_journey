@@ -1,2 +1,7 @@
 text="AbC123xy45"                    #extracting only the alphabets and numbers
 re.findall(r"[A-Z1-9]",text)
+
+
+
+text="hello my NAMe is AYUSh"  # extracting all the words with only lowercase letters
+re.findall(r"[a-z]+",text)
