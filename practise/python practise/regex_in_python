@@ -29,3 +29,8 @@ text="Order123Price500"              #remove digits from string USING SUB METHOD
 re.sub("[0-9]","",text)
 
 
+#names ending with 'a'
+text=["Riya","Priya","shalini","mahek"]
+for name in text:
+  if(re.findall(r"[a-z]+a$",name)):
+    print(name) 
