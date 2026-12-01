@@ -15,3 +15,7 @@ print(z)
 
 text="Aman123Riya456"      #negated chracter set (i.e the output must not have any numbers)
 re.findall(r"[^0-9]",text)
+
+
+text="Hello@World#2026".         #extract everything except the special character
+re.findall("[^@#!]",text)
