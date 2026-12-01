@@ -11,3 +11,7 @@ import re       #extract all the english alphabets
 text ="Hello PYThon Programing"
 z=re.findall(r"[A-Za-z]",text)
 print(z)
+
+
+text="Aman123Riya456"      #negated chracter set (i.e the output must not have any numbers)
+re.findall(r"[^0-9]",text)
