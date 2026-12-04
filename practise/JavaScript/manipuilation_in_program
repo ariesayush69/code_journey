@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+   <h1>HIII</h1>
+   <h1 id="hero">Hello duniya</h1>
+
+    <script>
+
+
+    //   let result =document.getElementsByTagName("h1")   
+    //document.getElementsByTagName("tag")~ to obtain content in the tag listed on the outer side from script 
+    //   console.log(result)
+    //   result[0].innerText="Hello World"
+
+
+    // console.log(document) ~ check the whole code or specific part of code using this (eg ~ to check the body content we use ~ console.log(document))
+
+//     console.log(document)
+//    document.body.innerHTML="<h1>I am Text
+// </h1>"  //changes the body content 
+
+//    document.body.style.backgroundColor="yellow"   // can also change body style in here by manupulation
+
+//    document.body.style.fontSize="25px"  // changes font size of content in body 
+
+   //print document in the console
+   console.log(document)
+
+   //print webiste title
+    console.log(document.title)
+
+    //Change the webpage title to My College
+    //document.body.innerHTML="<H1>MY COLLEGE</H1>"     // in this it goes to h1 tag and chnages the content inside the tag
+
+   //Change bg colour
+   document.body.style.backgroundColor="violet"
+
+   //Get Element by id 
+   let result = document.getElementById("hero")
+   result.innerText="thak gaya neh toh"
+   result.outerHTML="<h2>mew mew<h2>"
+     // whatever is written inside the " " get printed as it is 
+   console.log(result)
+    
+    
+
+    </script>
+</body>
+</html>
