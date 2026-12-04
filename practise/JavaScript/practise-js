@@ -11,11 +11,11 @@
     <h1 id="hero">Hello duniya</h1>
      -->
 
-    <p class="message">I am paragraph</p>
+    <!-- <p class="message">I am paragraph</p>
      <h1 class="message">I am Heading 1</h1>
-     <h2 class="message">I am Heading 2</h2>
+     <h2 class="message">I am Heading 2</h2> -->
     
-
+    <h1 id="head">HEY HI !!</h1>
      <button id="btn">click me </button>
 
     <script>
@@ -74,17 +74,25 @@
 
        //button manipulation
 
-       
-    let button = document.getElementById("btn")
-    console.log(button)
 
-    button.addEventListener("click",function()
-{
-    console.log("hello")
-    document.body.style.backgroundColor="yellow"
-})
+    // let button = document.getElementById("btn")
+    // console.log(button)
+    
+    // button.addEventListener("click",function()
+    // {
+    // console.log("hello")
+    // document.body.style.backgroundColor="yellow"
+    //  })
 
 
+     //     let heading = document.getElementById ("btn")
+     //     console.log(heading)
+
+     //    heading.addEventListener("click",function()
+     //     {
+     //     console.log("bye bye !!")
+     //     document.body.style.backgroundColor="pink"
+     //     })
         
     
     </script>
