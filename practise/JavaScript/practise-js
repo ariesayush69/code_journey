@@ -1,145 +1,92 @@
+<!DOCTYPE html>
 <html lang="en">
-    <body>
-        <script>
-            // let name = prompt ("Enter you name")     this is to take input from user
-            // console.log(name)
-            // console.log(typeof name)
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- 
+    <h1>HIII</h1>
+    <h1 id="hero">Hello duniya</h1>
+     -->
+
+    <p class="message">I am paragraph</p>
+     <h1 class="message">I am Heading 1</h1>
+     <h2 class="message">I am Heading 2</h2>
+    
+
+     <button id="btn">click me </button>
+
+    <script>
+
+
+    //   let result =document.getElementsByTagName("h1")   
+    //document.getElementsByTagName("tag")~ to obtain content in the tag listed on the outer side from script 
+    //   console.log(result)
+    //   result[0].innerText="Hello World"
+
+
+    // console.log(document) ~ check the whole code or specific part of code using this (eg ~ to check the body content we use ~ console.log(document))
+
+//     console.log(document)
+//    document.body.innerHTML="<h1>I am Text
+// </h1>"  //changes the body content 
+
+//    document.body.style.backgroundColor="yellow"   // can also change body style in here by manupulation
+
+//    document.body.style.fontSize="25px"  // changes font size of content in body 
+
+   //print document in the console
+  // console.log(document)
+
+   //print webiste title
+   // console.log(document.title)
+
+    //Change the webpage title to My College
+    //document.body.innerHTML="<H1>MY COLLEGE</H1>"     // in this it goes to h1 tag and chnages the content inside the tag
+
+   //Change bg colour
+   //document.body.style.backgroundColor="violet"
+
+   //Get Element by id 
+   //let result = document.getElementById("hero")
+   //result.innerText="thak gaya neh toh"
+   //result.outerHTML="<h2>mew mew<h2>"
+     // whatever is written inside the " " get printed as it is 
+   //console.log(result)
+    
+    // inner text vs inner HTML vs Outer HTML
+
+    //changes text | changes HTML content inside the HTML | changes html content of the element
+    //html tag treated as text
+
+
+    // let result =document.getElementsByClassName("message")
+    // console.log(result[0])
+    // console.log(result[1])
+    // console.log(result[2])
+    // for(let i=0;i<=result.length;i++){
+    //     result[i].innerText="Orange"
+    //     result[i].style.color="red"
+    //     result[i].style.backgroundColor="yellow"
+    
+
+       //button manipulation
+
+       
+    let button = document.getElementById("btn")
+    console.log(button)
+
+    button.addEventListener("click",function()
+{
+    console.log("hello")
+    document.body.style.backgroundColor="yellow"
+})
+
+
         
-        //   let menu = 2;
-        //   switch(menu){
-        //     case 1:
-        //         console.log("pizza")
-        //         break;
-        //     case 2:
-        //         console.log("burger")
-        //         break;
-
-
-
-        // let button = parseInt(prompt("press a button"))
-        //  switch(button){
-        //     case "1":
-        //         console.log("Hindi")
-        //         break;
-        //     case "1":
-        //         console.log("English")
-        //         break;
-            
-        //     case "1":
-        //         console.log("maths")
-        //         break;
-        //     case "1":
-        //         console.log("Python")
-        //         break;
-        //     case "1":
-        //         console.log("Jav")  
-        //         break;
-        //     default:
-        //         console.log("invalid ")                  
-              
-
-    //    for(let i=1 ;i<=10;i++)    //for looping in js
-    //    {
-    //     console.log(i)
-    //    }
-
-    // let i =1;            // for while loop ..
-    // while(i<=10){
-    //     console.log(i)
-    //     i++;
-    // }
     
-    // function greet(name){
-    //     console.log("Good Morning "+name)
-    // }
-    // let fName=prompt("Enter you name")               //to enter value from user 
-    // let LName=prompt("Enter you last name")
-    // greet(fName)
-    // greet(LName) 
-
-//    console.log("enter you number")          //to add two number
-// function add(a, b) {
-//     return a + b
-// }
-// let a = Number(prompt("enter number 1"))                     //check this type in case to input a nummber instead of a string 
-// let b = Number(prompt("enter number 2"))
-// let z = add(a, b)
-// console.log(z)
-
-
-    //P___R___A___C___T___I___C____E
-
-    
-    // function greet()
-    // {
-    //     console.log("hello world")
-    // }
-    // greet()
-             
-    
-    //  function name(name){
-    //     console.log("my name is "+name)
-    //  }     
-    //  name("ayush")
-
-
-
-    //  function numbers(n){
-    //     for (i=1;i<=n;i++)
-    //  {
-    //     console.log(i)
-    //  }
-    //  }
-    //  numbers(14)
-
-
-
-
-    // sum=0
-    // function sumnum(n){
-    //     for (i=1;i<=n;i++)
-    //  {
-    //     sum+=i
-    //  }
-    //  console.log(sum)
-    //  }
-    //  sumnum(14)
-
-     
-    //  multiple=1
-    //  function table(num){
-    //     for(let i=1;i<=10;i++){
-    //         multiple=num*i
-    //         console.log(num+" X "+i+" = "+multiple)
-    //         multiple=1
-    //     }
-    //  }
-    //  table(5)
-        
-
-
-    //  function voting(age)
-    //  {
-    //     if(age>=18)
-    //     console.log("eligible")
-    //     else{
-    //     console.log("not eligibe")
-    //       }
-    //  }
-    //  voting(19)
-
-
-
-    //  fact=1
-    //  function factorial(n){
-    //     for(let i=1;i<=n;i++)
-    //  {
-    //     fact=fact*i;
-    //  }
-    //  return fact;
-    //  }
-    //  console.log(factorial(5))
-
-        </script>
-    </body>
+    </script>
+</body>
 </html>
