@@ -1,0 +1,19 @@
+class dynamic_array{
+    public static void main(String[] args) {
+        sum(10,20);
+        sum(20,30,10);
+        sum(40,20,40,30);
+    }
+    static void sum(int ... arr) //static word is mandatory otherwise it will not called by the main function because it is static and you cannot call the dynamic funstion in the static caller 
+    {
+        for(int a:arr){
+            System.out.println(a);
+        }
+        // for(int b:arr1){.   // two varargs cannot be made in one function 
+
+        // }
+     System.out.println("variable length "+arr.length);
+    }
+     //void new(int a , char c ,String n, double n1, double n2).  //varargs are always written at last always during at last 
+
+}
