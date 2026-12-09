@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+     body {
+     margin: 0;
+     min-height: 100vh;
+     display: grid;
+     place-items: center; /* centers both horizontally & vertically */
+}
+        .one{
+            height: 50px;
+            width: 50px;
+            background-color: yellow;
+            animation-name: anim;
+            animation-iteration-count: 5;
+            animation-duration: 5s;
+            animation-timing-function: ease-in-out;
+            animation-direction: alternate;
+            animation-fill-mode: forwards;
+            
+        }
+        @keyframes anim{
+            from{
+                transform: scale(0.5) rotate(0deg)
+                translateX(0px);
+                background-color: yellow;
+            }
+            to{
+                transform: scale(1.5) rotate(360deg) translate(100px,200px);
+                background-color: blueviolet;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="one">
+      one
+    </div>
+</body>
+</html>
